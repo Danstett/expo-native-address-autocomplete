@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo": [
+        "./node_modules/expo"
+      ],
+      "expo/*": [
+        "./node_modules/expo/*"
+      ]
+    }
+  }
+}

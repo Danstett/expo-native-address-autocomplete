@@ -1,0 +1,37 @@
+{
+  "name": "expo-native-address-autocomplete",
+  "version": "0.1.0",
+  "description": "Free, key-less address autocomplete for Expo / React Native using Apple Maps (MapKit) on iOS. Fall back to Google Places or Radar only when you need to.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "ios",
+    "expo-module.config.json",
+    "!**/.DS_Store"
+  ],
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "mapkit",
+    "address",
+    "autocomplete",
+    "geocoding",
+    "places",
+    "google-places-alternative",
+    "radar-alternative"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Danstett/expo-native-address-autocomplete.git"
+  },
+  "homepage": "https://github.com/Danstett/expo-native-address-autocomplete#readme",
+  "bugs": "https://github.com/Danstett/expo-native-address-autocomplete/issues",
+  "author": "Dylan Anstett",
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": "*",
+    "react-native": "*"
+  }
+}
